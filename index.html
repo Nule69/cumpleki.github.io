@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feliz cumpleaños ki</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div>
+    <video class="video-fondo" autoplay muted loop playsinline>
+    <source src="lluvia.mp4" type="video/mp4" />
+  </video>
+    </div>
+    
+    <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.video-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+
+</style>
+    <div class="card">
+        <div class="face front">
+            <img src="img1.jpeg" alt="">
+            <h3>feliz</h3>
+        </div>
+        <div class="face back">
+            <h3>m m </h3>
+            <p>espero que en este dia tan especial al menos puedas descansar, pasarla lindo, no pensar demasiado, por que este es tu dia.
+            asi que a descansar sin sentir culpa y disfrutar 
+            </p>
+            <div class="link">
+                <a href="#">te quiero ki</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="face front">
+            <img src="img2.jpeg" alt="">
+            <h3>cumpleaños</h3>
+        </div>
+        <div class="face back">
+            <h3>m m </h3>
+            <p>sos una persona realmente agradable, te mereces tener un lindo futuro. ojala logres todas tus metas, ojala nunca te rindas por mas cansada que estes. espero logres tener todo lo que deseas.</p>
+            <div class="link">
+                <a href="#">te quiero mucho</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="face front">
+            <img src="img3.jpeg" alt="">
+            <h3>ki!!!</h3>
+        </div>
+        <div class="face back">
+            <h3>m m m</h3>
+            <p>no se me ocurre que mas decir, sos muy wapa y seguro haces muy ricas tortas espero un dia probar una de tus tortas, meno espero hoy tengas un muy lindo dia</p>
+            <div class="link">
+                <a href="#">te quiero mucho ki</a>
+            </div>
+        </div>
+    </div>
+     <audio id="musica" autoplay loop>
+  <source src="Avril Lavigne - Complicated (Piano Cover) Synthesia Tutorial by LittleTranscriber.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio HTML5.
+</audio>
+  <script>
+  const audio = document.getElementById("musica");
+
+  document.addEventListener("click", () => {
+    if (audio.paused) {
+      audio.play();
+    }
+  }, { once: true });
+</script>
+ 
+</body>
+</html>

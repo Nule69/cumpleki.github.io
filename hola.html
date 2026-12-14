@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video de fondo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <video class="video-fondo" autoplay muted loop playsinline>
+    <source src="lluvia.mp4" type="video/mp4" />
+  </video>
+
+  <main class="contenido">
+    <h1>Mi página</h1>
+  </main>
+</body>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.video-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.contenido {
+  position: relative;
+  z-index: 1;
+  color: #ffffff;
+  min-height: 100vh;
+}
+
+</style>
+</html>
