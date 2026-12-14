@@ -11,14 +11,14 @@ body {
     align-items: center;
     justify-content: center;
     min-height: 100vh;
-  
+   
 }
 
 
 .card {
     position: relative;
     width: 300px;
-    height: 290px;
+    height: 350px;
     margin: 20px;
 }
 
@@ -57,7 +57,7 @@ body {
 
 .card .back {
     transform: perspective(600px) rotateY(180deg);
-    background: rgb(235, 95, 160);
+    background: rgb(11, 13, 34);
     padding: 15px;
     color: #f3f3f3;
     display: flex;
